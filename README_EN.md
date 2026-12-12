@@ -2,7 +2,7 @@
 
 <h1 align="center">DSH BTW</h1>
 
-> **The local development build targets DSH 0.3.0 Alpha 1.**  The release links and requirements below describe the previous public build.
+> **[DSH 0.3.0 RC1 · 0.1.14](https://github.com/gulagala001/dsh-btw/releases/latest)** · Use the RC1 .tgz asset. The installation links below are for DSH 0.2.2.
 
 <p align="center"><strong>Ask a quick side question while the main task keeps running.</strong><br>A DeepSeek Harness plugin</p>
 

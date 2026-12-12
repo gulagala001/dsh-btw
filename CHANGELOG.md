@@ -1,3 +1,29 @@
+# DSH BTW 0.1.14 · DSH 0.3.0-rc.1
+
+[中文](#zh-0114) · [English](#en-0114)
+
+<a id="zh-0114"></a>
+
+## 中文
+
+- 切换会话时隔离旁聊上下文和流式回复。
+- 适配 DSH 0.3.0 RC1。旧版 0.2.2 请使用对应的历史发行包。
+
+<a id="en-0114"></a>
+
+## English
+
+- Isolated side conversations and streaming replies across session changes.
+- Targets DSH 0.3.0 RC1. For DSH 0.2.2, use the corresponding earlier release.
+
+## 安装 / Installation
+
+DSH **0.3.0-rc.1** · Node.js **^24.22.3 || >=26.13.1**
+
+[固定安装包 / Install package](https://github.com/gulagala001/dsh-btw/releases/download/v0.1.14-dsh.0.3.0-rc.1/gulagala001-dsh-btw-0.1.14-dsh.0.3.0-rc.1.tgz) · [SHA256SUMS](https://github.com/gulagala001/dsh-btw/releases/download/v0.1.14-dsh.0.3.0-rc.1/SHA256SUMS)
+
+---
+
 # DSH BTW 0.1.13 · DSH 0.2.2-rc.3
 
 [中文](#zh-0113) · [English](#en-0113)
